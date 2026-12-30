@@ -33,6 +33,20 @@
   "scripts": {
     "build": "cd vendor/atom-languageclient && npm run build"
   },
+  "configSchema": {
+    "brief-completions": {
+      "type": "boolean",
+      "default": true,
+      "title": "Brief Completions",
+      "description": "Whether to include holes for arguments when completing the name of a function (false) or produce only the function name as the completion (true)."
+    },
+    "show-implicits": {
+      "type": "boolean",
+      "default": false,
+      "title": "Show Implicits",
+      "description": "Show implicit arguments and parameters in expressions."
+    }
+  },
   "consumedServices": {
     "linter-indie": {
       "versions": {
